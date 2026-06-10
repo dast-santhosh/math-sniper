@@ -1,0 +1,297 @@
+[12:56:56] [INFO] math_sniper — Filesystem initialised OK
+[12:56:56] [ERROR] math_sniper — load_settings failed: Expecting value: line 1 column 1 (char 0)
+[12:56:56] [INFO] math_sniper — seed_data_files complete
+[12:56:56] [INFO] math_sniper — Filesystem initialised OK
+[12:56:56] [INFO] math_sniper — MathSniperGame initialised
+[12:59:19] [INFO] math_sniper — Game exited cleanly
+[12:59:35] [INFO] math_sniper — Filesystem initialised OK
+[12:59:35] [INFO] math_sniper — seed_data_files complete
+[12:59:35] [INFO] math_sniper — Filesystem initialised OK
+[12:59:35] [INFO] math_sniper — MathSniperGame initialised
+[13:00:18] [ERROR] math_sniper — register_user error: No columns to parse from file
+[13:02:12] [INFO] math_sniper — Registered new user: SANDY
+[13:02:22] [INFO] math_sniper — Login: SANDY
+[13:02:28] [ERROR] math_sniper — get_user_sessions error: 'timestamp'
+[13:04:13] [INFO] math_sniper — Game exited cleanly
+[13:05:25] [INFO] math_sniper — Filesystem initialised OK
+[13:05:25] [INFO] math_sniper — seed_data_files complete
+[13:05:25] [INFO] math_sniper — Filesystem initialised OK
+[13:05:25] [INFO] math_sniper — MathSniperGame initialised
+[13:05:38] [INFO] math_sniper — Login: SANDY
+[13:05:46] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:05:47] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:06:19] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:06:22] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:06:24] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:06:30] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:06:32] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:06:36] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:06:38] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:06:41] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:06:45] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:06:47] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:06:49] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:06:53] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:06:55] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:06:57] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:07:00] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:07:04] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:07:06] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:07:08] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:07:10] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:07:17] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:07:18] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:07:18] [INFO] math_sniper — Session saved: 20260610-130718-KYWS
+[13:07:18] [DEBUG] math_sniper — Updated stats for SANDY
+[13:07:18] [DEBUG] math_sniper — Leaderboard rebuilt
+[13:07:26] [DEBUG] math_sniper — Leaderboard rebuilt
+[13:09:56] [INFO] math_sniper — Game exited cleanly
+[13:14:51] [INFO] math_sniper — Filesystem initialised OK
+[13:14:51] [INFO] math_sniper — seed_data_files complete
+[13:14:52] [INFO] math_sniper — Filesystem initialised OK
+[13:14:52] [INFO] math_sniper — MathSniperGame initialised
+[13:14:55] [INFO] math_sniper — Loaded image: bg_menu.png
+[13:15:38] [INFO] math_sniper — Registered new user: SANDY1
+[13:15:46] [INFO] math_sniper — Login: SANDY1
+[13:15:46] [INFO] math_sniper — Loaded image: crosshair.png
+[13:15:58] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:15:59] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:16:06] [INFO] math_sniper — Loaded image: splatter_g.png
+[13:16:08] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:16:13] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:16:17] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:16:23] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:16:30] [INFO] math_sniper — Loaded image: star_bonus.png
+[13:16:31] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:16:46] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:16:56] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:17:05] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:17:11] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:17:17] [INFO] math_sniper — Loaded image: splatter_r.png
+[13:17:18] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:17:22] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:17:36] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:17:45] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:17:47] [INFO] math_sniper — Session saved: 20260610-131747-RXMV
+[13:17:47] [DEBUG] math_sniper — Updated stats for SANDY1
+[13:17:48] [DEBUG] math_sniper — Leaderboard rebuilt
+[13:17:51] [INFO] math_sniper — Game exited cleanly
+[13:37:29] [INFO] math_sniper — Filesystem initialised OK
+[13:37:29] [INFO] math_sniper — seed_data_files complete
+[13:37:30] [INFO] math_sniper — Filesystem initialised OK
+[13:37:30] [INFO] math_sniper — MathSniperGame initialised
+[13:37:30] [INFO] math_sniper — Loaded image: icon.png
+[13:37:35] [INFO] math_sniper — Loaded image: bg_menu.png
+[13:37:51] [INFO] math_sniper — Login: SANDY1
+[13:37:51] [INFO] math_sniper — Loaded image: crosshair.png
+[13:38:01] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:38:02] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:38:06] [INFO] math_sniper — Loaded image: skull.png
+[13:38:32] [INFO] math_sniper — Filesystem initialised OK
+[13:38:32] [INFO] math_sniper — seed_data_files complete
+[13:38:32] [INFO] math_sniper — Filesystem initialised OK
+[13:38:34] [INFO] math_sniper — MathSniperGame initialised
+[13:38:34] [INFO] math_sniper — Loaded image: icon.png
+[13:38:36] [INFO] math_sniper — Loaded image: bg_menu.png
+[13:39:00] [INFO] math_sniper — Registered new user: SURIYA
+[13:39:07] [INFO] math_sniper — Login: SURIYA
+[13:39:07] [INFO] math_sniper — Loaded image: crosshair.png
+[13:39:12] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:39:13] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:39:23] [INFO] math_sniper — Loaded image: splatter_g.png
+[13:39:25] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:39:36] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:39:48] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:39:58] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:40:10] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:40:22] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:40:31] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:40:40] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:40:56] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:40:56] [INFO] math_sniper — Loaded image: splatter_r.png
+[13:40:58] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:41:05] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:41:19] [INFO] math_sniper — Session saved: 20260610-134119-VIG0
+[13:41:19] [DEBUG] math_sniper — Updated stats for SURIYA
+[13:41:19] [DEBUG] math_sniper — Leaderboard rebuilt
+[13:41:35] [INFO] math_sniper — Game exited cleanly
+[13:49:46] [INFO] math_sniper — Filesystem initialised OK
+[13:49:46] [INFO] math_sniper — seed_data_files complete
+[13:49:47] [INFO] math_sniper — Filesystem initialised OK
+[13:49:48] [INFO] math_sniper — MathSniperGame initialised
+[13:49:48] [INFO] math_sniper — Loaded image: icon.png
+[13:49:51] [INFO] math_sniper — Loaded image: bg_menu.png
+[13:50:42] [INFO] math_sniper — Login: SURIYA
+[13:50:42] [INFO] math_sniper — Loaded image: crosshair.png
+[13:50:48] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:50:49] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:50:57] [INFO] math_sniper — Loaded image: splatter_g.png
+[13:50:59] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:51:06] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:51:12] [INFO] math_sniper — Loaded image: splatter_r.png
+[13:51:14] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:51:21] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:51:29] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:51:34] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:51:36] [INFO] math_sniper — Session saved: 20260610-135136-U0C4
+[13:51:36] [DEBUG] math_sniper — Updated stats for SURIYA
+[13:51:36] [DEBUG] math_sniper — Leaderboard rebuilt
+[13:51:45] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:51:46] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:51:58] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:52:02] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:52:08] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:52:14] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:52:29] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:52:32] [INFO] math_sniper — Loaded image: star_bonus.png
+[13:52:33] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:52:45] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:52:52] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:53:00] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:53:04] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:53:09] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:53:14] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:53:20] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:53:28] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:53:32] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:53:35] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:53:36] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:53:39] [INFO] math_sniper — Session saved: 20260610-135339-IKK7
+[13:53:39] [DEBUG] math_sniper — Updated stats for SURIYA
+[13:53:39] [DEBUG] math_sniper — Leaderboard rebuilt
+[13:53:40] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:54:19] [DEBUG] math_sniper — Leaderboard rebuilt
+[13:55:54] [INFO] math_sniper — Filesystem initialised OK
+[13:55:54] [INFO] math_sniper — seed_data_files complete
+[13:55:54] [INFO] math_sniper — Filesystem initialised OK
+[13:55:55] [INFO] math_sniper — MathSniperGame initialised
+[13:55:55] [INFO] math_sniper — Loaded image: icon.png
+[13:55:57] [INFO] math_sniper — Loaded image: bg_menu.png
+[13:56:36] [INFO] math_sniper — Login: SANDY1
+[13:56:36] [INFO] math_sniper — Loaded image: crosshair.png
+[13:56:41] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:56:43] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:56:54] [INFO] math_sniper — Loaded image: splatter_r.png
+[13:56:57] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:57:09] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:57:17] [INFO] math_sniper — Loaded image: splatter_g.png
+[13:57:18] [INFO] math_sniper — Loaded image: star_bonus.png
+[13:57:19] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:57:25] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:57:34] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:57:40] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:57:41] [INFO] math_sniper — Session saved: 20260610-135741-Q9SX
+[13:57:41] [DEBUG] math_sniper — Updated stats for SANDY1
+[13:57:41] [DEBUG] math_sniper — Leaderboard rebuilt
+[13:57:55] [DEBUG] math_sniper — Leaderboard rebuilt
+[13:58:29] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:58:30] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:58:41] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:58:49] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:58:57] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:59:08] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:59:14] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:59:18] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[13:59:20] [INFO] math_sniper — Session saved: 20260610-135920-M27I
+[13:59:20] [DEBUG] math_sniper — Updated stats for SANDY1
+[13:59:20] [DEBUG] math_sniper — Leaderboard rebuilt
+[13:59:33] [INFO] math_sniper — Game exited cleanly
+[14:29:05] [INFO] math_sniper — Filesystem initialised OK
+[14:29:05] [INFO] math_sniper — seed_data_files complete
+[14:29:05] [INFO] math_sniper — Filesystem initialised OK
+[14:29:06] [INFO] math_sniper — MathSniperGame initialised
+[14:29:06] [INFO] math_sniper — Loaded image: icon.png
+[14:29:09] [INFO] math_sniper — Loaded image: bg_menu.png
+[14:30:08] [INFO] math_sniper — Registered new user: NANDU
+[14:30:17] [INFO] math_sniper — Login: NANDU
+[14:30:17] [INFO] math_sniper — Loaded image: crosshair.png
+[14:30:20] [DEBUG] math_sniper — Leaderboard rebuilt
+[14:30:40] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[14:30:41] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[14:30:48] [INFO] math_sniper — Loaded image: splatter_r.png
+[14:30:50] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[14:30:57] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[14:30:57] [INFO] math_sniper — Loaded image: splatter_g.png
+[14:30:59] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[14:31:10] [INFO] math_sniper — Session saved: 20260610-143110-I2MR
+[14:31:10] [DEBUG] math_sniper — Updated stats for NANDU
+[14:31:10] [DEBUG] math_sniper — Leaderboard rebuilt
+[14:31:16] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[14:31:17] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[14:31:26] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[14:31:33] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[14:31:46] [INFO] math_sniper — Loaded image: star_bonus.png
+[14:31:47] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[14:31:56] [INFO] math_sniper — Session saved: 20260610-143156-W671
+[14:31:56] [DEBUG] math_sniper — Updated stats for NANDU
+[14:31:56] [DEBUG] math_sniper — Leaderboard rebuilt
+[14:32:01] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[14:32:02] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[14:32:10] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[14:32:14] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[14:32:17] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[14:32:20] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[14:32:25] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[14:32:30] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[14:32:33] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[14:32:37] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[14:32:39] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[14:32:44] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[14:32:48] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[14:32:52] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[14:32:56] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[14:33:04] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[14:33:07] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[14:33:14] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[14:33:16] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[14:33:24] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[14:33:30] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[14:33:34] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[14:33:37] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[14:33:42] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[14:33:46] [INFO] math_sniper — Session saved: 20260610-143346-UDL0
+[14:33:46] [DEBUG] math_sniper — Updated stats for NANDU
+[14:33:46] [DEBUG] math_sniper — Leaderboard rebuilt
+[14:33:47] [DEBUG] math_sniper — Leaderboard rebuilt
+[14:34:06] [DEBUG] math_sniper — Leaderboard rebuilt
+[14:34:16] [INFO] math_sniper — Game exited cleanly
+[14:44:17] [INFO] math_sniper — Filesystem initialised OK
+[14:44:17] [INFO] math_sniper — seed_data_files complete
+[14:44:17] [INFO] math_sniper — Filesystem initialised OK
+[14:44:17] [INFO] math_sniper — MathSniperGame initialised
+[14:44:17] [INFO] math_sniper — Loaded image: icon.png
+[14:44:21] [INFO] math_sniper — Loaded image: bg_menu.png
+[14:59:38] [INFO] math_sniper — Filesystem initialised OK
+[14:59:38] [INFO] math_sniper — seed_data_files complete
+[14:59:38] [INFO] math_sniper — Filesystem initialised OK
+[14:59:38] [INFO] math_sniper — MathSniperGame initialised
+[14:59:38] [INFO] math_sniper — Loaded image: icon.png
+[14:59:42] [INFO] math_sniper — Loaded image: bg_menu.png
+[15:00:29] [INFO] math_sniper — Login: SANDY1
+[15:00:29] [INFO] math_sniper — Loaded image: crosshair.png
+[15:00:35] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[15:00:36] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[15:00:39] [INFO] math_sniper — Loaded image: star_bonus.png
+[15:00:43] [INFO] math_sniper — Loaded image: splatter_r.png
+[15:00:45] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[15:00:57] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[15:01:04] [INFO] math_sniper — Loaded image: splatter_g.png
+[15:01:06] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[15:01:10] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[15:01:15] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[15:01:24] [INFO] math_sniper — Session saved: 20260610-150124-T616
+[15:01:24] [DEBUG] math_sniper — Updated stats for SANDY1
+[15:01:24] [DEBUG] math_sniper — Leaderboard rebuilt
+[15:01:25] [DEBUG] math_sniper — Leaderboard rebuilt
+[15:01:31] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[15:01:32] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[15:01:41] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[15:01:51] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[15:01:58] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[15:02:03] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[15:02:11] [ERROR] math_sniper — Groq API call failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[15:02:16] [INFO] math_sniper — Session saved: 20260610-150216-Z0N2
+[15:02:16] [DEBUG] math_sniper — Updated stats for SANDY1
+[15:02:16] [DEBUG] math_sniper — Leaderboard rebuilt
+[15:02:18] [DEBUG] math_sniper — Leaderboard rebuilt
+[15:03:03] [INFO] math_sniper — Game exited cleanly
